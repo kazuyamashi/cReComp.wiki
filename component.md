@@ -21,7 +21,7 @@
 
 <a name="class-compoent"></a>
 ## class Compoent
-All of configuration are stored in this class object.
+コンポーネントに関する設定内容はこのクラスに格納されます．
 
 ```python
 cp = Compoent("component_name")
@@ -38,7 +38,7 @@ cp = Compoent("component_name")
 
 <a name="showinfo-"></a>
 ####show_info( )
-The methods show information of component configuration.
+このメソッドを呼び出すとコンポーネントに関する設定内容をコンソールに出力できます．
 
 ```python
 cp.show_info()
@@ -52,7 +52,8 @@ cp.show_info()
 
 <a name="addinput-"></a>
 ####add_input( )
-The methods add input signal to your component.
+inputの信号を追加します．
+
 ```python
 cp.add_input(name, bit)
 ```
@@ -66,7 +67,7 @@ cp.add_input(name, bit)
 
 <a name="addoutput-"></a>
 ####add_output( )
-The methods add output signal to your component.
+outputの信号を追加します．
 
 ```python
 cp.add_output(name, bit)
@@ -81,7 +82,7 @@ cp.add_output(name, bit)
 
 <a name="addinout-"></a>
 ####add_inout( )
-The methods add inout signal to your component.
+inoutの信号を追加します．
 
 ```python
 cp.add_inout(name, bit)
@@ -96,7 +97,7 @@ cp.add_inout(name, bit)
 
 <a name="addreg-"></a>
 ####add_reg( )
-The methods add register to your component.
+register信号を追加します．
 
 ```python
 cp.add_reg(name, bit)
@@ -111,7 +112,7 @@ cp.add_reg(name, bit)
 
 <a name="addwire-"></a>
 ####add_wire( )
-The methods add wire to your component.
+wire信号を追加します．
 
 ```python
 cp.add_wire(name, bit)
@@ -126,7 +127,7 @@ cp.add_wire(name, bit)
 
 <a name="addul-"></a>
 ####add_ul( )
-The methods add [userlogic](userlogic.md) object to your component.
+コンポーネントに[userlogic](userlogic.md) クラスのオブジェクトを追加します．
 
 ```python
 cp.add_ul(ul)
@@ -140,7 +141,7 @@ cp.add_ul(ul)
 
 <a name="addcom-"></a>
 ####add_com( )
-The methods add class object in module [communication](communication.md) to your component.
+コンポーネントに [communication](communication.md)クラスのオブジェクトを追加します．
 
 ```python
 cp.add_com(com)
@@ -156,6 +157,7 @@ cp.add_com(com)
 <a name="rospackaging-"></a>
 ####ros_packaging( )
 If the methods is called, cReComp generated package for ROS.
+このメソッドを呼ぶとROSパッケージも同時に生成します．
 
 ```python
 cp.ros_packaging()
@@ -169,7 +171,7 @@ cp.ros_packaging()
 
 <a name="componentize-"></a>
 ####componentize( )
-If the methods is called, cReComp executes componentization.
+このメソッドを呼ぶとコンポーネント化を実行します．
 
 ```python
 cp.componentize()
@@ -183,7 +185,7 @@ cp.componentize()
 
 <a name="generatehardware-"></a>
 ####generate_hardware( )
-If the methods is called, cReComp executes only hardware part in component oriented interface.
+このメソッドはコンポーネントのハードウェア部のみを生成します．
 
 ```python
 cp.generate_hardware()
@@ -197,7 +199,7 @@ cp.generate_hardware()
 
 <a name="generatesoftware-"></a>
 ####generate_software( )
-If the methods is called, cReComp executes only softwrare part in component oriented interface.
+このメソッドはコンポーネントのソフトウェア部のみを生成します．
 
 ```python
 cp.generate_software()
